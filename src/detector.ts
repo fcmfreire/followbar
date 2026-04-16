@@ -17,7 +17,7 @@ export const defaultConfig: DetectorConfig = {
   dp: 1,
   minDist: 50,
   param1: 100,
-  param2: 30,
+  param2: 60,
   minRadius: 20,
   maxRadius: 300,
 };

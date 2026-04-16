@@ -18,6 +18,7 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
 
   <header>
     <div class="logo">FOLLOW<span>BAR</span></div>
+    <div style="font-size:10px;letter-spacing:3px;color:#e8ff00">fcmfreire & cloud.ai</div>
     <div style="font-size:10px;letter-spacing:3px;color:var(--muted)">ANÁLISE DE MOVIMENTO</div>
   </header>
 
@@ -52,8 +53,8 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
         <div class="params-row">
           <div class="param-card">
             <label>Sensibilidade (param2)</label>
-            <input type="range" id="p-param2" min="10" max="80" value="30" />
-            <div class="param-val" id="v-param2">30</div>
+            <input type="range" id="p-param2" min="10" max="80" value="60" />
+            <div class="param-val" id="v-param2">60</div>
           </div>
           <div class="param-card">
             <label>Raio mínimo (px)</label>
@@ -382,7 +383,7 @@ function drawTrailOnCanvas(canvas: HTMLCanvasElement, vw: number, vh: number) {
     else ctx.lineTo(x, y);
   });
   ctx.strokeStyle = 'rgba(232,255,0,0.85)';
-  ctx.lineWidth   = 2.5;
+  ctx.lineWidth   = 7.5;
   ctx.lineJoin    = 'round';
   ctx.lineCap     = 'round';
   ctx.stroke();
@@ -435,7 +436,7 @@ function animateTrail(canvas: HTMLCanvasElement, vw: number, vh: number) {
       else ctx.lineTo(x, y);
     });
     ctx.strokeStyle = 'rgba(232,255,0,0.85)';
-    ctx.lineWidth   = 2.5;
+    ctx.lineWidth   = 7.5;
     ctx.lineJoin    = 'round';
     ctx.lineCap     = 'round';
     ctx.stroke();
@@ -503,7 +504,7 @@ btnSaveVideo.addEventListener('click', async () => {
           else ctx.lineTo(p.x, p.y);
         });
         ctx.strokeStyle = 'rgba(232,255,0,0.9)';
-        ctx.lineWidth   = 3;
+        ctx.lineWidth   = 6;
         ctx.lineJoin    = 'round';
         ctx.lineCap     = 'round';
         ctx.stroke();
